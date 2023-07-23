@@ -1,0 +1,2 @@
+REPLACE INTO appsteer.user_preference (UserID, UserUUID, PreferenceKey, PreferenceValue) SELECT ?, ?, ?, IF(PreferenceValue IS NOT NULL, 0,0) 
+FROM appsteer.user_preference WHERE UserUUID = ? AND PreferenceKey = ?;
